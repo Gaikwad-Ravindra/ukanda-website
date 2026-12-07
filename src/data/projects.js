@@ -1,0 +1,5 @@
+export const projects = [
+  { number: '01', title: 'Battery management test setup', category: 'BMS testing', image: 'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1000&q=85', description: 'Illustrative concept for a customized BMS test system. Project details and imagery are placeholders pending UKANDA approval.' },
+  { number: '02', title: 'Production traceability workflow', category: 'Software & traceability', image: 'https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1000&q=85', description: 'Illustrative concept for barcode-led material tracking and production visibility. This is not a completed UKANDA project.' },
+  { number: '03', title: 'Machine monitoring interface', category: 'Automation & monitoring', image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85', description: 'Illustrative concept for add-on machine monitoring and fault status reporting. Replace with an approved project case study.' },
+]
