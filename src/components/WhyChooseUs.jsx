@@ -41,9 +41,9 @@ const strengths = [
   },
 ]
 
-export default function WhyChooseUs() {
+export default function WhyChooseUs({ className = '' }) {
   return (
-    <section className="section why-section">
+    <section className={`section why-section${className ? ` ${className}` : ''}`}>
       <div className="container why-layout">
         <div className="why-intro">
           <SectionHeading

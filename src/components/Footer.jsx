@@ -1,13 +1,8 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, Camera, Network, X } from 'lucide-react'
+import { solutions } from '../data/solutions.js'
 
-const productLinks = [
-  'Customized software',
-  'Customized hardware',
-  'Automation & testing',
-  'BMS & harness testing',
-  'Store & traceability',
-]
+const currentYear = new Date().getFullYear()
 
 function PolicyDialog({ policy, onClose }) {
   useEffect(() => {
@@ -48,14 +43,13 @@ function PolicyDialog({ policy, onClose }) {
 
 export default function Footer() {
   const [activePolicy, setActivePolicy] = useState(null)
-  const year = new Date().getFullYear()
 
   return (
     <footer className="site-footer">
       <div className="container">
         <div className="footer-main">
           <div className="footer-brand-column">
-            <a className="footer-brand" href="#home" aria-label="UKANDA home">
+            <a className="footer-brand" href="/" aria-label="UKANDA home">
               <img src="/images/ukanda-logo.png" alt="UKANDA Electronics & Automation" />
             </a>
             <p>
@@ -78,17 +72,17 @@ export default function Footer() {
 
           <div className="footer-column">
             <h3>Explore</h3>
-            <a href="#about">About UKANDA</a>
-            <a href="#solutions">Products & solutions</a>
-            <a href="#industries">Industries / applications</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact us</a>
+            <a href="/about">About UKANDA</a>
+            <a href="/products">Products & solutions</a>
+            <a href="/industries">Industries / applications</a>
+            <a href="/projects">Projects</a>
+            <a href="/contact">Contact us</a>
           </div>
 
           <div className="footer-column">
             <h3>What we do</h3>
-            {productLinks.map((product) => (
-              <a href="#solutions" key={product}>{product}</a>
+            {solutions.map((product) => (
+              <a href={`/products/${product.slug}`} key={product.slug}>{product.title}</a>
             ))}
           </div>
 
@@ -97,14 +91,14 @@ export default function Footer() {
             <a href="tel:+918625835583">+91 86258 35583</a>
             <a href="mailto:ukanda1207@gmail.com">ukanda1207@gmail.com</a>
             <p>Gat No. 478/5, Nanekarwadi, Ram Nagar, Chakan, Tal. Khed, Dist. Pune – 410501, Maharashtra, India.</p>
-            <a className="footer-contact-link" href="#contact">
+            <a className="footer-contact-link" href="/contact">
               Send an enquiry <ArrowUpRight size={14} aria-hidden="true" />
             </a>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <span>© {year} UKANDA Electronics & Automation. All rights reserved.</span>
+          <span>© {currentYear} UKANDA Electronics & Automation. All rights reserved.</span>
           <div>
             <button type="button" onClick={() => setActivePolicy('Privacy Policy')}>
               Privacy Policy
@@ -112,7 +106,7 @@ export default function Footer() {
             <button type="button" onClick={() => setActivePolicy('Terms & Conditions')}>
               Terms & Conditions
             </button>
-            <a href="#home">Back to top ↑</a>
+            <a href="/">Back to top ↑</a>
           </div>
         </div>
       </div>

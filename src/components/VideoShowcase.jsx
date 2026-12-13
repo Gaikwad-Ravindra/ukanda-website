@@ -11,7 +11,7 @@ const videos=[
 export default function VideoShowcase() {
   const [activeVideo,setActiveVideo]=useState(null)
   return (
-    <section className="section video-section">
+    <section className="section video-section" id="videos">
       <div className="container">
         <SectionHeading eyebrow="Take a closer look" title="See our engineering solutions in action" description="An introduction to our areas of work. Company video footage will be added when available."/>
         <div className="video-showcase">

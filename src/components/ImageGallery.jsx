@@ -73,7 +73,7 @@ export default function ImageGallery() {
       : galleryImages.filter((image) => image.category === activeCategory)
 
   return (
-    <section className="section gallery-section">
+    <section className="section gallery-section" id="images">
       <div className="container">
         <div className="gallery-heading-row">
           <SectionHeading
